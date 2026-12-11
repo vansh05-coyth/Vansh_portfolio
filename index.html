@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Vansh Choudhary — BCA AI & ML student, aspiring AI and Machine Learning developer.">
+  <title>Vansh Choudhary | AI & ML Developer</title>
+  <link rel="icon" href="assets/avatar.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home">VC<span>.</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a>
+        <a href="#education">Education</a><a href="#contact" class="nav-cta">Contact</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero container" id="home">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> BCA AI & ML Student · Building and learning</p>
+        <h1>Hi, I'm <span>Vansh Choudhary.</span><br>AI &amp; ML Developer</h1>
+        <p class="hero-text">I’m a curious computer science student exploring Python, machine learning, and practical software projects. I enjoy turning ideas into useful applications and learning something new with every build.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#projects">Explore my projects <span>↗</span></a>
+          <a class="button secondary" href="#contact">Get in touch</a>
+        </div>
+        <div class="quick-stats">
+          <div><strong>BCA</strong><small>AI &amp; ML</small></div>
+          <div><strong>Python</strong><small>Project work</small></div>
+          <div><strong>Always</strong><small>Learning</small></div>
+        </div>
+      </div>
+      <div class="hero-visual">
+        <div class="avatar-card">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <img src="assets/avatar.svg" alt="Illustrated developer avatar" class="avatar">
+          <div class="floating-chip chip-top">AI / ML</div>
+          <div class="floating-chip chip-bottom"><span class="status-dot"></span> Open to learning</div>
+        </div>
+        <div class="visual-caption">Curiosity in. Projects out.</div>
+      </div>
+    </section>
+
+    <section class="section container" id="about">
+      <div class="section-heading"><p class="eyebrow">A LITTLE ABOUT ME</p><h2>Learning by <span>building.</span></h2></div>
+      <div class="about-card">
+        <p>I'm Vansh, a first-year BCA student specializing in Artificial Intelligence and Machine Learning. I'm developing my programming foundations and exploring how data and intelligent systems can solve real-world problems.</p>
+        <p>My current interests include Python development, data analysis, machine learning fundamentals, and building projects that I can share and improve on GitHub.</p>
+        <div class="about-tags"><span>Problem solving</span><span>Project based learning</span><span>AI curiosity</span></div>
+      </div>
+    </section>
+
+    <section class="section container" id="skills">
+      <div class="section-heading"><p class="eyebrow">WHAT I'M LEARNING</p><h2>My <span>skills.</span></h2><p class="section-subtitle">Skills and tools I’m developing through coursework and practice.</p></div>
+      <div class="skills-grid">
+        <article class="skill-card"><div class="skill-icon">⌘</div><h3>Programming</h3><p>C · Python</p><small>Fundamentals, logic, and problem solving</small></article>
+        <article class="skill-card"><div class="skill-icon">✦</div><h3>AI &amp; Machine Learning</h3><p>ML fundamentals · Fraud detection</p><small>Learning data-driven models and evaluation</small></article>
+        <article class="skill-card"><div class="skill-icon">▤</div><h3>Data &amp; Databases</h3><p>NumPy · Pandas · SQL · MySQL</p><small>Working with data and structured records</small></article>
+        <article class="skill-card"><div class="skill-icon">⌁</div><h3>Developer Tools</h3><p>Git · GitHub · VS Code</p><small>Version control and development workflow</small></article>
+        <article class="skill-card"><div class="skill-icon">◫</div><h3>Web Basics</h3><p>HTML · CSS · JavaScript</p><small>Creating responsive web experiences</small></article>
+        <article class="skill-card"><div class="skill-icon">↗</div><h3>Growth Mindset</h3><p>Practice · Research · Iteration</p><small>Improving projects step by step</small></article>
+      </div>
+    </section>
+
+    <section class="section container" id="projects">
+      <div class="section-heading projects-heading"><div><p class="eyebrow">SELECTED WORK</p><h2>My <span>projects.</span></h2><p class="section-subtitle">Public GitHub repositories load automatically below.</p></div><a class="text-link" href="https://github.com/vansh05-coyth" target="_blank" rel="noopener">View GitHub profile ↗</a></div>
+      <div id="projectGrid" class="projects-grid" aria-live="polite"><div class="loading-card">Loading public GitHub projects…</div></div>
+      <p id="projectNote" class="project-note">Projects are fetched from the GitHub public API. If it is temporarily unavailable, use the GitHub profile link above.</p>
+    </section>
+
+    <section class="section container" id="education">
+      <div class="section-heading"><p class="eyebrow">MY JOURNEY</p><h2><span>Education.</span></h2></div>
+      <div class="timeline-card"><div class="timeline-mark"></div><div><p class="timeline-date">Currently studying</p><h3>Bachelor of Computer Applications (BCA)</h3><p class="timeline-focus">Artificial Intelligence &amp; Machine Learning</p><p>First year · Building foundations in computer science, programming, and AI/ML.</p></div></div>
+    </section>
+
+    <section class="contact-section" id="contact">
+      <div class="container contact-inner">
+        <div><p class="eyebrow">LET'S CONNECT</p><h2>Have an idea?<br><span>Let's talk.</span></h2><p class="contact-copy">Feel free to reach out about projects, learning, or collaboration.</p></div>
+        <form id="contactForm" class="contact-form">
+          <label for="senderName">Your name</label><input id="senderName" name="name" required placeholder="Name">
+          <label for="senderEmail">Your email</label><input id="senderEmail" name="email" type="email" required placeholder="you@example.com">
+          <label for="senderMessage">Message</label><textarea id="senderMessage" name="message" rows="4" required placeholder="Write your message…"></textarea>
+          <button class="button primary" type="submit">Create email message ↗</button>
+          <p class="form-note">This opens your email app with the message filled in. Set your email in <code>script.js</code>.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container"><a class="brand" href="#home">VC<span>.</span></a><p>Designed and built by Vansh Choudhary · <span id="year"></span></p><a href="https://github.com/vansh05-coyth" target="_blank" rel="noopener">GitHub ↗</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
